@@ -1,4 +1,4 @@
-# 📊 Power BI HR Analysis Dashboard
+# 📊 Power-BI-Dynamic-HR-Analytics-Dashboard-Visualizing-Workforce-Trends-and-Insights
 
 ## 🧾 Project Description
 The **Power BI HR Analysis Dashboard** is a beginner-friendly, real-time business intelligence project designed to transform raw employee data into meaningful insights.  
